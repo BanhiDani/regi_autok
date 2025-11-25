@@ -1,0 +1,29 @@
+#szeljobbra{
+    float: right;
+}
+
+main{
+    display: grid;
+    grid-template-areas: 1fr 1fr 1fr;
+
+}
+
+article{
+    grid-area: "ar";
+}
+
+header{
+    grid-area: "h";
+}
+
+footer{
+    grid-area: "f";
+}
+
+figure{
+    grid-area: "fg";
+}
+
+nav{
+    grid-area: "n";
+}
